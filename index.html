@@ -41,7 +41,7 @@ nav.scrolled{background:rgba(8,22,40,.92);backdrop-filter:blur(14px);box-shadow:
 .btn-wa:hover{transform:translateY(-2px)}
 /* hero */
 .hero{position:relative;min-height:100svh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--navy)}
-.hero-bg{position:absolute;inset:-6%;background:radial-gradient(900px 500px at 78% 18%,rgba(201,162,75,.28),transparent 60%),radial-gradient(700px 420px at 12% 85%,rgba(19,47,82,.9),transparent 65%),linear-gradient(135deg,#132f52 0%,#0a1a2f 55%,#06101e 100%);will-change:transform;transform:scale(1.05)}
+.hero-bg{position:absolute;inset:-6%;background:url(assets/hero.jpg) center/cover;will-change:transform;transform:scale(1.05)}
 .hero-shade{position:absolute;inset:0;background:linear-gradient(270deg,rgba(6,16,30,.92) 8%,rgba(6,16,30,.62) 46%,rgba(6,16,30,.18) 78%),linear-gradient(0deg,rgba(6,16,30,.85),transparent 42%)}
 .hero-grain{position:absolute;inset:0;opacity:.5;background-image:radial-gradient(rgba(255,255,255,.14) 1px,transparent 1px);background-size:26px 26px;mask-image:linear-gradient(180deg,transparent,#000 30%,#000 70%,transparent)}
 .hero-in{position:relative;z-index:2;padding:132px 0 92px;width:min(1180px,92%);margin-inline:auto}
@@ -74,7 +74,6 @@ nav.scrolled{background:rgba(8,22,40,.92);backdrop-filter:blur(14px);box-shadow:
 .card h3{color:var(--navy);font-size:1.28rem;margin-bottom:8px}
 .card p{color:var(--mut);font-size:.98rem}
 .card .tag{position:absolute;z-index:2;bottom:14px;inset-inline-start:16px;background:rgba(8,22,40,.72);color:var(--gold2);padding:5px 14px;border-radius:999px;font-size:.8rem;font-weight:700;backdrop-filter:blur(6px)}
-.ph-fallback{height:100%;display:grid;place-items:center;background:radial-gradient(340px 200px at 70% 20%,rgba(201,162,75,.25),transparent 60%),linear-gradient(135deg,#132f52 0%,#0a1a2f 55%,#06101e 100%);transition:.6s}.card:hover .ph-fallback{transform:scale(1.07)}
 /* steps */
 .steps{background:linear-gradient(180deg,#fff,var(--bg))}
 .step{display:flex;gap:20px;padding:28px;background:#fff;border:1px solid var(--line);border-radius:var(--r);transition:.3s}
@@ -84,7 +83,7 @@ nav.scrolled{background:rgba(8,22,40,.92);backdrop-filter:blur(14px);box-shadow:
 .step p{color:var(--mut);font-size:.96rem}
 /* owners */
 .owners{position:relative;color:#fff;overflow:hidden;background:var(--navy)}
-.owners-bg{position:absolute;inset:0;background:linear-gradient(135deg,#132f52 0%,#0a1a2f 55%,#06101e 100%);opacity:.34}
+.owners-bg{position:absolute;inset:0;background:url(assets/fleet.jpg) center/cover;opacity:.34}
 .owners-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,16,30,.88),rgba(6,16,30,.72))}
 .owners .wrap{position:relative;z-index:2}
 .owners h2{color:#fff}
@@ -96,7 +95,7 @@ nav.scrolled{background:rgba(8,22,40,.92);backdrop-filter:blur(14px);box-shadow:
 .owner span{color:var(--gold2);font-weight:700;font-size:.92rem;letter-spacing:.5px}
 /* cta band */
 .cta{position:relative;color:#fff;text-align:center;overflow:hidden}
-.cta-bg{position:absolute;inset:0;background:linear-gradient(135deg,#132f52 0%,#0a1a2f 55%,#06101e 100%)}
+.cta-bg{position:absolute;inset:0;background:url(assets/hero.jpg) center/cover}
 .cta-shade{position:absolute;inset:0;background:rgba(6,16,30,.78)}
 .cta .wrap{position:relative;z-index:2;padding:88px 0}
 .cta h2{font-size:clamp(1.8rem,5vw,2.8rem);margin-bottom:12px}
@@ -171,11 +170,11 @@ footer{background:#06101e;color:#aebdd2;padding:52px 0 110px}
 <section class="sec" id="services"><div class="wrap">
   <div class="sec-head reveal"><span class="eyebrow">خدماتنا</span><h2>حلول لوجستية متكاملة • شحن بري</h2><p>خدمات مصممة لتنقل شحنتك بثقة، من أول خطوة حتى التسليم.</p></div>
   <div class="grid grid-3">
-    <article class="card tilt reveal"><div class="ph"><div class="ph-fallback" role="img" aria-label="شاحنة نقل بري على الطريق"><svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="#e6c87a" stroke-width="1.4"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7z"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg></div><span class="tag">شحن بري</span></div>
+    <article class="card tilt reveal"><div class="ph"><img src="assets/truck-road.jpg" alt="شاحنة نقل بري على الطريق"><span class="tag">شحن بري</span></div>
       <div class="bd"><h3>الشحن البري</h3><p>نقل بري منظم لشحنتك من نقطة الاستلام حتى نقطة التسليم، بعناية واهتمام في كل مرحلة.</p></div></article>
-    <article class="card tilt reveal"><div class="ph"><div class="ph-fallback" role="img" aria-label="مستودع لوجستي"><svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="#e6c87a" stroke-width="1.4"><path d="M3 21V9l9-6 9 6v12"/><path d="M7 21v-8h10v8"/><path d="M7 17h10"/></svg></div><span class="tag">حلول متكاملة</span></div>
+    <article class="card tilt reveal"><div class="ph"><img src="assets/warehouse.jpg" alt="مستودع لوجستي"><span class="tag">حلول متكاملة</span></div>
       <div class="bd"><h3>الحلول اللوجستية المتكاملة</h3><p>إدارة متكاملة لعملية الشحن بالكامل، بحيث تتعامل مع جهة واحدة من البداية للنهاية.</p></div></article>
-    <article class="card tilt reveal"><div class="ph"><div class="ph-fallback" role="img" aria-label="أسطول شاحنات"><svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="#e6c87a" stroke-width="1.4"><path d="M1 8h9v8H1zM10 11h3l2.4 2.4V16H10z"/><circle cx="4.5" cy="16.5" r="1.6"/><circle cx="13" cy="16.5" r="1.6"/><path d="M16 9h5v7h-3"/><circle cx="18.6" cy="16.5" r="1.6"/></svg></div><span class="tag">متابعة مباشرة</span></div>
+    <article class="card tilt reveal"><div class="ph"><img src="assets/fleet.jpg" alt="أسطول شاحنات"><span class="tag">متابعة مباشرة</span></div>
       <div class="bd"><h3>متابعة الشحنة عبر واتساب</h3><p>تواصل مباشر معنا عبر واتساب لمتابعة شحنتك والاستفسار عنها في أي وقت.</p></div></article>
   </div>
 </div></section>
